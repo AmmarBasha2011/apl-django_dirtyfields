@@ -1,0 +1,20 @@
+{
+  "name": "django_dirtyfields",
+  "package": "django-dirtyfields",
+  "version": "1.0.0",
+  "title": "مكتبة django_dirtyfields — مكتبة dirtyfields للغة APL للغة APL",
+  "description": "مكتبة dirtyfields للغة APL. كلمات عربية للغة APL تلف حزمة dirtyfields.",
+  "entry": "django_dirtyfields_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-dirtyfields"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_dirtyfields"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_dirtyfields"
+}
